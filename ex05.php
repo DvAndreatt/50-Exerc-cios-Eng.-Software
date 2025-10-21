@@ -1,0 +1,7 @@
+<?php
+  $soma = 0;
+   
+    for ($i = 1; $i <= 100; $i++) { // echo fora das chaves para resultar somente na soma total
+        $soma += $i;
+       }
+ echo "A soma dos números de 1 a 100 é: " . $soma;
